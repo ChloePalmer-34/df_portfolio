@@ -1,1 +1,9 @@
-# df_portfolio
+# Welcome
+
+This is my data science portfolio
+
+## Education
+**Neuroscience and Behavior B.S.**
+
+Simmons University
+
